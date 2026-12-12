@@ -8,7 +8,7 @@ Every problem hit while building/running recipe-repo, with cause and the fix tha
 - **Cause:** License text pasted incompletely (the file stops exactly where many templates wrap to a second page).
 - **Fix:** Replaced with the complete standard MIT text (`Copyright (c) 2026 phuchungbhutia`).
 
-### 7.1 Wrong active `gh` account on a multi-account machine
+### 7.2 Wrong active `gh` account on a multi-account machine
 - **Problem:** `gh auth status` showed the owner account `phuchungbhutia` with `Active account: false` (another account was active), so pushes could have gone to the wrong identity or failed with 403.
 - **Cause:** This machine has more than one logged-in GitHub account; `gh` only uses the active one.
 - **Fix:** `gh auth switch --user phuchungbhutia`, then confirm with `gh auth status` (owner = Active: true) and `gh api user --jq .login` before any push.
