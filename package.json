@@ -1,0 +1,19 @@
+{
+  "name": "recipe-repo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown recipes with ingredient-based search (static GitHub Pages site, not an npm library).",
+  "license": "MIT",
+  "author": "phuchungbhutia",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phuchungbhutia/recipe-repo.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node generate-recipes-json.js",
+    "check": "node --check generate-recipes-json.js && node scripts/check-recipes.js"
+  }
+}
